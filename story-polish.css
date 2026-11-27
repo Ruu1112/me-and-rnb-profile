@@ -1,0 +1,15 @@
+/* Confine the reading area within the blue sheet; preserve the full story. */
+.intro-pin .about-stage .bio { gap:3.5%; }
+.intro-pin .bio h2.editorial-title { font-size:clamp(21px,3cqw,42px); line-height:1.12; margin:0; }
+.intro-pin .bio .story-heading { max-width:90%; margin:0; font:400 clamp(13px,1.18cqw,17px)/1.55 var(--cn-title); }
+.intro-pin .bio #aboutText { flex:1 1 auto; width:88%; max-height:44%; min-height:0; margin:0 auto; padding:0 10px 0 0; overflow-y:auto; overflow-x:hidden; scrollbar-width:thin; scrollbar-color:#74828a66 transparent; font-family:var(--cn-body); font-size:clamp(14px,1.18cqw,16px); line-height:1.85; text-align:left; white-space:pre-line; overflow-wrap:anywhere; }
+.intro-pin .bio #aboutText::-webkit-scrollbar { width:3px; }
+.intro-pin .bio #aboutText::-webkit-scrollbar-thumb { background:#74828a66; border-radius:3px; }
+.intro-pin .bio > a { padding:8px 12px; border-width:3px; font-size:clamp(10px,.86cqw,13px); line-height:1.3; }
+.intro-pin .about-stage .pink-paper { border:0; background:url('media/pink-scrollwork.png') center / 100% 100% no-repeat; opacity:.92; box-shadow:0 2px 6px #39231e1f; }
+@media(max-width:650px) {
+ .intro-pin .bio #aboutText { width:87%; font-size:14px; line-height:1.7; max-height:42%; }
+ .intro-pin .bio h2.editorial-title { font-size:3.4cqw; }
+ .intro-pin .bio .story-heading { font-size:1.65cqw; }
+ .intro-pin .bio > a { font-size:1.4cqw; padding:4px 6px; }
+}

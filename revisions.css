@@ -1,0 +1,52 @@
+:root { --cn-title:'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif; --cn-body:'Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif; --en-title:'Baskerville','Libre Baskerville',Georgia,serif; --labels:'Avenir Next',Avenir,'Hiragino Sans GB',sans-serif; }
+body,button,input,textarea,select { font-family:var(--cn-body); font-weight:400; }
+h1,h2,h3,.editorial-title { font-family:var(--en-title),'Songti SC',serif; font-weight:400; }
+.card-text,.intro,.profile-text,.photo-note,.now-note,.liner-copy p,.paper-detail p,.gift-list p,.contact-note-copy,.media-wall blockquote,.album-index #albumIntro { font-family:var(--cn-body); font-style:normal; font-weight:400; }
+.tape-side .card .card-text { font-family:var(--cn-body); font-size:16px; line-height:1.85; }
+.tape-side .card .card-title,.track-detail .card-title,.album-index h3,.story-heading { font-family:var(--cn-title); font-weight:300; }
+.tape-side .card .card-title { font-size:clamp(24px,2.2vw,32px); line-height:1.35; }
+.card-meta,.card-number,.eyebrow,.featured-label,.index-label,header nav,.tape-side h3 span,.photo-date,.now-artist,.pager-status,.media-piece figcaption { font-family:var(--labels); font-style:normal; font-weight:400; }
+.tape-side h3 { font-family:var(--cn-body); font-weight:400; }
+.media-wall .media-piece figcaption { font-size:14px; line-height:1.6; font-family:var(--cn-body); }
+#contactCard.organic-insert { background:transparent; border:0; outline:none; box-shadow:none; padding:0; }
+#contactCard.organic-insert img { display:block; width:100%; height:100%; object-fit:contain; filter:drop-shadow(0 3px 3px #55473328); }
+#galleryOne { background:#b8bec8; }
+#galleryOne .photo-open img { object-fit:contain; }
+.media-wall { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:46px 42px; align-items:center; padding:50px 8% 90px; isolation:isolate; }
+.media-wall .media-piece { grid-column:span 2; min-width:0; margin:0; transform:rotate(var(--tilt,0deg)); }
+.media-wall .media-piece:nth-of-type(1),.media-wall .media-piece:nth-of-type(2),.media-wall .media-piece:nth-of-type(8),.media-wall .media-piece:nth-of-type(9) { grid-column:span 3; }
+.media-wall .media-piece:nth-of-type(4) { grid-column:span 4; }
+.media-wall .media-piece:nth-of-type(5) { grid-column:span 2; }
+.media-wall .media-piece img { object-fit:cover; }
+.media-wall .media-photo .photo-open img { aspect-ratio:4/3; }
+.media-wall .media-lyrics { height:auto; min-height:0; justify-content:center; align-self:center; padding:24px 20px 16px; box-shadow:2px 4px 8px #4c3b2e2c; border-bottom:2px dotted #a58c6f66; }
+.media-wall .media-lyrics blockquote { font-family:var(--cn-body); font-size:clamp(17px,1.5vw,22px); line-height:1.85; white-space:pre-line; }
+.media-wall .media-lyrics figcaption { margin-top:14px; font-size:12px; color:#796455; }
+.media-wall .media-audio { min-height:0; padding:22px 18px; }
+.media-wall .media-audio audio { margin-top:0; }
+.media-wall .media-audio .listen { font-size:14px; }
+.media-wall .media-video { padding:8px 8px 14px; background:var(--grain),#e6d5d3; box-shadow:2px 4px 8px #4c3b2e28; }
+.collage-decoration { position:absolute; z-index:2; object-fit:contain; pointer-events:none; height:auto; width:90px; filter:drop-shadow(0 3px 2px #3b2e2733); }
+.collage-flower { left:2%; top:28%; width:95px; transform:rotate(-15deg); }
+.collage-star { right:3%; top:55%; width:65px; transform:rotate(18deg); }
+.collage-silver { left:47%; bottom:2%; width:70px; }
+@media(max-width:850px) {
+ .media-wall { gap:35px 25px; padding-inline:6%; }
+ .media-wall .media-piece,.media-wall .media-piece:nth-of-type(n) { grid-column:span 3; }
+ .media-wall .media-audio { grid-column:span 6; max-width:480px; justify-self:center; width:100%; }
+ .media-wall .media-lyrics { padding:18px 15px; }
+ .collage-decoration { width:55px; }
+}
+@media(max-width:550px) {
+ .media-wall { display:flex; flex-wrap:wrap; gap:30px 7%; align-items:center; padding:32px 7% 65px; }
+ .media-wall .media-piece { flex:0 0 100%; }
+ .media-wall .media-lyrics { flex-basis:80%; margin:0 auto; }
+ .media-wall .media-photo .photo-open img { aspect-ratio:4/3; }
+ .media-wall .media-lyrics blockquote { font-size:18px; }
+ .tape-side .card .card-title { font-size:24px; }
+ .tape-side .card .card-text { font-size:15px; }
+}
+@media(max-width:850px) { .media-wall .media-piece.media-audio { grid-column:span 6; } }
+
+/* Secondary media wall removed at the owner’s request. */
+#mediaWall.media-wall-empty { display:none; }

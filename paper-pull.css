@@ -1,0 +1,46 @@
+/* Solid overlapping paper, withdrawn from beneath the cover as the reader scrolls. */
+.intro-pin { overflow:clip; }
+.intro-pin .hero > .layer { opacity:1; }
+.intro-pin .about-stage .about-paper > * { opacity:1; }
+.intro-pin .about-stage .about-paper { transform-origin:center center; }
+.intro-pin .hero > .layer,.intro-pin .about-stage > .layer { will-change:translate; }
+@media(prefers-reduced-motion:reduce) {
+ .intro-pin { overflow:visible; }
+ .intro-pin .hero > .layer,.intro-pin .about-stage > .layer { will-change:auto; }
+}
+
+/* Allow the packed blue and burgundy sheets to peek around the notebook. */
+.intro-pin .about-stage { clip-path:none; }
+.intro-pin .hero .sheet > p { max-width:24ch; width:54%; font-size:1.18cqw; line-height:1.2; }
+
+/* Use the cover's actual 1280:740 aspect ratio: viewport height must not stretch it. */
+.intro-pin { height:min(57.8125vw,832.5px); }
+.intro-pin > .stage { height:100%; }
+.intro-pin > .hero { margin-top:0; }
+.intro-pin .about-stage > img:not(.signature) { opacity:var(--story-ornament-opacity,0); }
+.intro-pin .about-stage .about-signature { opacity:calc(var(--story-ornament-opacity,0) * .42); }
+@media(prefers-reduced-motion:reduce) {
+ .intro-pin { height:auto; }
+ .intro-pin > .stage { height:auto; }
+ .intro-pin .about-stage > img:not(.signature) { opacity:1; }
+ .intro-pin .about-stage .about-signature { opacity:.42; }
+}
+
+/* Fit the entire cover, including the silver box, within the visible opening view. */
+.intro-pin { width:min(100%,1440px,calc((100svh - var(--nav-height)) * 1.72972973)); height:min(57.8125vw,832.5px,calc(100svh - var(--nav-height))); margin-inline:auto; }
+.intro-pin > .stage { width:100%; height:100%; }
+.about-anchor { bottom:min(57.8125vw,832.5px,calc(100svh - var(--nav-height))); }
+/* Photo < blue paper < notebook; the silver box remains above these papers. */
+.intro-pin .hero > figure.photo { z-index:5; }
+@media(prefers-reduced-motion:reduce) {
+ .intro-pin { width:100%; height:auto; }
+ .intro-pin > .stage { height:auto; }
+ .about-anchor { bottom:0; }
+}
+
+/* A small local enlargement around each accepted center; retain placement and stacking. */
+.intro-pin .hero > .layer { scale:1.04; transform-origin:center center; }
+.intro-pin .about-stage > .about-paper,.intro-pin .about-stage > .pink-paper { scale:var(--packed-scale,1.04); transform-origin:center center; }
+@media(prefers-reduced-motion:reduce) {
+ .intro-pin .about-stage > .about-paper,.intro-pin .about-stage > .pink-paper { scale:1; }
+}

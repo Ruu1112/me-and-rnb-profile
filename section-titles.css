@@ -1,0 +1,30 @@
+/* One section-heading style, taken from the existing Favorite Albums heading. */
+:root{
+ --section-title-font:var(--en-title,'Baskerville'),Georgia,serif;
+ --section-title-size:clamp(24px,3vw,44px);
+ --section-title-ink:#251e19;
+}
+#tracks.editorial-tracks>h2.editorial-title,
+#albums .album-intro #albumHeading,
+#gallery.gallery-section>h2.editorial-title,
+#contactStage h2.contact-title,
+#aboutStage .bio h2.editorial-title,
+#nowPlaying .rotation-header h2{
+ font-family:var(--section-title-font);
+ font-size:var(--section-title-size);
+ font-style:italic;
+ font-weight:400;
+ line-height:1.04;
+ letter-spacing:-.025em;
+ color:var(--section-title-ink);
+ text-transform:none;
+ text-shadow:none;
+}
+#tracks.editorial-tracks>h2.editorial-title::after{content:none;display:none}
+#nowPlaying .rotation-header h2 span{display:inline;margin-left:0;font:inherit;letter-spacing:inherit}
+#nowPlaying .rotation-header h2 span::before{content:' '}
+#nowPlaying .rotation-header>div:first-child{min-width:0}
+/* The story sits inside a scaled collage sheet; fit the shared face to that sheet on phones. */
+@media(max-width:650px){
+ #aboutStage .bio h2.editorial-title{font-size:min(var(--section-title-size),3.4cqw)}
+}

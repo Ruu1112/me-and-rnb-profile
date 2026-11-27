@@ -1,0 +1,53 @@
+/* Match the supplied envelope composition on its 1280 × 700 coordinate plane. */
+#contact .contact-pin { height:min(calc(100svh - var(--nav-height)),56vw); }
+#contactStage { --height:700; }
+#contactStage .contact-title { display:none; }
+#contactStage > img[src*="1c50b31b"] { --x:160!important;--y:-20!important;--w:880!important;--h:880!important;--z:1!important; }
+#contactStage > img[src*="e12ed174"] { display:none; }
+#contactStage > img[src*="d1cfa013"] { --x:160!important;--y:-20!important;--w:880!important;--h:880!important;--z:5!important; }
+#contactStage > img[src*="ce4c4f80"] { --x:570!important;--y:305!important;--w:210!important;--h:205!important;--z:7!important; }
+#contactCard { --x:95!important;--y:100!important;--w:320!important;--h:215!important;--r:-11deg!important;--z:6!important; padding:0; border:0; outline:0; box-shadow:0 3px 8px #37452e26; background:var(--grain),#aab785; }
+.enclosed-books { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1.25cqw; width:100%; height:100%; padding:7%; color:#17271b; border:.85cqw solid #c9c58f; cursor:pointer; font-family:var(--cn-body); background:linear-gradient(#829c6980,#829c69ad),url('media/stage-silhouette.png') center 45%/cover; background-blend-mode:multiply; }
+.book-card-title { font-size:1.75cqw; font-weight:400; }
+.book-card-copy { font-size:1.05cqw; line-height:1.6; white-space:pre-line; }
+.book-card-link { font-size:1.05cqw; text-decoration:underline; text-underline-offset:.25em; }
+#contactMessage { --x:405!important;--y:155!important;--w:420!important;--h:225!important;--r:-27deg!important;--z:6!important; background:none; border:0; outline:0; box-shadow:none; padding:0 11%; gap:1.2cqw; overflow:visible; }
+#contactMessage .contact-lace { position:absolute; z-index:-1; left:50%; top:50%; width:82%; height:210%; max-width:none; object-fit:fill; transform:translate(-50%,-50%) rotate(90deg); pointer-events:none; }
+#contactMessage #recommendPrompt { width:260%; max-width:none; text-align:center; font-family:var(--cn-body); font-size:1.1cqw; line-height:1.6; white-space:pre-line; }
+#contactMessage #recommendSong { white-space:nowrap; font:400 1.1cqw/1.5 var(--cn-body); color:#222; text-decoration:underline; }
+#contactPhoto { --x:840!important;--y:55!important;--w:300!important;--h:265!important;--r:9deg!important;--z:4!important; padding:1.1% 1.1% 3.3%; background:#f5f2ee; }
+#contactPhoto .placeholder { background:#b5bfca; }
+#contactPhoto img { object-fit:cover; }
+#contactStage .contact-signature { --x:-45!important;--y:380!important;--w:1380!important;--h:310!important; opacity:.45; }
+#contact .gift-pocket { display:none; }
+.enclosed-book-list { padding-left:24px; margin-top:24px; }
+.enclosed-book-list li { margin:24px 0; padding:0 0 18px 10px; border-bottom:1px solid #baa68b66; }
+.enclosed-book-list h3 { font-size:24px; margin:0 0 8px; }
+.enclosed-book-list p { margin:8px 0; }
+.message-detail form,.message-detail label { display:grid; gap:14px; }
+.message-detail textarea { width:100%; resize:vertical; padding:14px; font:16px/1.8 var(--cn-body); background:#faf5e9; border:1px solid #bba991; }
+.message-local-note { color:#786558; font-size:14px; }
+.saved-message { padding:14px; margin-top:14px; background:#e9e0d1; white-space:pre-wrap; overflow-wrap:anywhere; }
+@media(max-width:650px) {
+ #contact .contact-pin { height:65vw; min-height:260px; }
+ .book-card-title { font-size:2.5cqw; }.book-card-copy { font-size:1.6cqw; }.book-card-link { font-size:1.6cqw; }
+ #contactMessage #recommendPrompt,#contactMessage #recommendSong { font-size:1.65cqw; }
+}
+#contactMessage { padding:0; }
+#contactMessage #recommendPrompt { width:65%; }
+/* Fit the whole composition in the pinned viewport without stretching its paper assets. */
+#contact .contact-pin { height:min(54.6875vw,787.5px,calc(100svh - var(--nav-height))); min-height:0; }
+#contact .contact-pin > #contactStage { width:min(100vw,1440px,calc((100svh - var(--nav-height)) * 1.828571)); height:min(54.6875vw,787.5px,calc(100svh - var(--nav-height))); margin:auto; --height:700; }
+#contactStage > img[src*="1c50b31b"],#contactStage > img[src*="d1cfa013"] { --x:240!important;--y:-30!important;--w:810!important;--h:810!important; }
+#contactCard { --x:150!important;--y:105!important;--w:320!important;--h:215!important; }
+#contactCard .enclosed-books { background:url('media/green-ink-wash.png') center/100% 100% no-repeat; background-blend-mode:normal; border:0; color:#17271b; }
+#contactMessage { --x:410!important;--y:180!important;--w:420!important;--h:225!important; }
+#contactMessage .contact-lace { width:102.5%;height:262.5%; }
+#contactPhoto { --x:885!important;--y:70!important;--w:295!important;--h:260!important; }
+#contactStage > img[src*="ce4c4f80"] { --x:610!important;--y:335!important;--w:220!important;--h:215!important; }
+/* All inserts sit behind the real envelope front, including at full extension. */
+#envelopeContents { position:absolute; inset:0; z-index:3; pointer-events:none; clip-path:inset(var(--pack-top,32%) var(--pack-right,25%) 0 var(--pack-left,25%)); }
+#envelopeContents .enclosed-books,#envelopeContents #recommendSong { pointer-events:auto; }
+#contactStage > img[src*="d1cfa013"] { --z:8!important; }
+#envelopeContents #contactMessage { --y:150!important; }
+#envelopeContents > img[src*="ce4c4f80"] { --x:595!important;--y:265!important;--w:280!important;--h:274!important;--z:7!important; }

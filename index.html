@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>我与 R&amp;B</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#151411;background:#e8e3cc;font:16px Arial,"PingFang SC",sans-serif}header{position:sticky;top:0;z-index:30;background:linear-gradient(105deg,#ede8d1,#e6e2cc);height:87px;display:grid;align-items:center;grid-template-columns:1fr auto 1fr;padding:0 5.3vw}header>a{font-size:32px;letter-spacing:-1px}nav{font-size:14px;line-height:1.1}nav:first-child a:first-child{margin-right:52px}nav:last-child{text-align:right}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}section{scroll-margin-top:87px}h1,h2,p,figure{margin:0}.stage{position:relative;max-width:1440px;margin:auto;overflow:hidden;container-type:inline-size}.home{background:#e7e3ce}.hero{aspect-ratio:1280/740;margin-top:-20px}.layer{position:absolute;left:calc(var(--x)*100%/1280);top:calc(var(--y)*100%/var(--height));width:calc(var(--w)*100%/1280);height:calc(var(--h)*100%/var(--height));z-index:var(--z);transform:rotate(var(--r,0deg));object-fit:fill}.hero,.gallery{--height:740}.sheet{background:#eee8d8;box-shadow:0 2px 8px #24190e38;padding:4% 3% 2% 5%;border-radius:1px;font-size:1.35cqw}.sheet:before{content:'';position:absolute;left:5%;top:15%;width:3%;aspect-ratio:1;background:#bcc9ce;border-radius:50%;box-shadow:0 15cqw #bcc9ce,0 29cqw #bcc9ce}.sheet h1{font-size:2.6cqw;letter-spacing:-.07em}.sheet p{margin-top:2%;max-width:14ch;font-weight:bold}.sheet dl{margin:27% 0 0;border:1px dotted}.sheet dl div{padding:3%;border-bottom:1px dotted}.sheet dl div:last-child{border:0}.sheet dt{font-size:.85cqw}.sheet dd{margin:2px 0 0;font-family:Georgia,serif;font-style:italic}.photo,.polaroid{background:#f4f0e8;padding:1%;box-shadow:1px 3px 8px #15141458}.polaroid{padding-bottom:4%}.placeholder{height:100%;display:grid;place-items:center;color:#eee6d7;background:radial-gradient(circle at 65% 20%,#9a7a6f,transparent 45%),linear-gradient(140deg,#2d202f,#514548 45%,#1c1a23);text-align:center;font-size:clamp(10px,1.4cqw,18px)}.placeholder img{width:100%;height:100%;object-fit:cover;display:block}.mono .placeholder{background:radial-gradient(ellipse at 30% 35%,#b5b5ae,#343433 65%)}.note{background:#c4d2de;padding:4% 3%;font-size:1.4cqw}.note strong{font-size:2.9cqw}.note p{margin-top:1em;max-width:12em}#about{background:#fff;padding:75px max(6vw,24px);display:grid;grid-template-columns:1fr 2fr;gap:24px}h2{font-size:clamp(28px,4vw,50px);font-weight:400}.intro{max-width:550px;line-height:1.7}.tracks{padding:74px 2% 44px}.tracks h2{margin-bottom:30px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.card{font:inherit;color:inherit;border:0;background:white;text-align:left;cursor:pointer;display:grid;grid-template-columns:46% 1fr;gap:4%;padding:12px;min-height:360px;box-shadow:0 1px 13px #30281950}.card:hover{box-shadow:0 3px 18px #30281980}.cover{min-height:280px;background:radial-gradient(circle at 45% 44%,#d1af8b 0 5%,transparent 5.5%),repeating-radial-gradient(circle at 45% 44%,#262028 0 2px,#322b35 2px 4px);color:#fff;display:grid;place-items:end start;padding:12px}.card-copy{display:flex;flex-direction:column;justify-content:space-between;padding-right:4%}.card-copy span{display:block}.card-title{font-size:21px}.card-meta{font-size:14px}.card-text{font-size:15px;line-height:1.5}.gallery{aspect-ratio:1280/740}.gallery-section h2{margin:40px 2% 0}.contact{--height:630;aspect-ratio:1280/630}.contact-note{background:#9ca27c;padding:3%;font-size:2cqw}.signature{text-align:center;font:italic 11cqw Georgia,serif;color:#50463888;pointer-events:none}dialog{width:min(950px,94vw);max-height:90vh;padding:35px 30px;border:0;border-radius:13px}dialog::backdrop{background:#1f190d42}dialog .card{box-shadow:none;cursor:default;min-height:460px}dialog .card-copy{padding-right:30px}.close{position:absolute;right:14px;top:12px;border:0;border-radius:50%;width:38px;height:38px;background:#efede4;font-size:24px;cursor:pointer}.listen{display:inline-block;text-decoration:underline;margin-top:12px}
+@media(max-width:650px){header{height:70px;padding:0 12px}header>a{font-size:22px}nav{font-size:11px}nav:first-child a:first-child{margin-right:8px}section{scroll-margin-top:70px}.hero{margin-top:0}.sheet,.note{font-size:2cqw}#about{grid-template-columns:1fr;padding-block:36px}.tracks{padding:40px 12px}.cards{grid-template-columns:1fr}.card{min-height:250px}.cover{min-height:200px}.card-title{font-size:17px}.card-text{font-size:14px}dialog{padding:46px 12px 12px}dialog .card{grid-template-columns:1fr;gap:14px;min-height:0}dialog .card-copy{padding:0;gap:12px}}
+</style>
+<link rel="stylesheet" href="refinements.css">
+<link rel="stylesheet" href="scroll-scenes.css">
+<link rel="stylesheet" href="enhancements.css">
+<link rel="stylesheet" href="scrapbook.css">
+<link rel="stylesheet" href="revisions.css">
+<link rel="stylesheet" href="contact.css">
+<link rel="stylesheet" href="story-polish.css">
+<link rel="stylesheet" href="paper-pull.css">
+<link rel="stylesheet" href="repeat-player.css">
+<link rel="stylesheet" href="track-editorial.css">
+<link rel="stylesheet" href="album-polish.css">
+<link rel="stylesheet" href="section-titles.css">
+<link rel="stylesheet" href="content-copy.css">
+<header><nav><a href="#home">HOME</a><a href="#about">MY R&amp;B STORY</a><br><a href="#tracks">TRACK NOTES</a></nav><a class="wordmark" href="#home" aria-label="我与 R&amp;B，返回首页"><img src="assets/signature.png" alt="Me &amp; R&amp;B"></a><nav><a href="#albums">FAVORITE ALBUMS</a><a href="#gallery">MEDIA COLLAGE</a><br><a href="#contact">CONTACT</a></nav></header>
+<main>
+<section class="home scroll-scene" id="home"><div class="scene-pin intro-pin"><div class="stage hero" id="hero">
+<figure class="layer photo" style="--x:170;--y:70;--w:320;--h:400;--r:6deg;--z:2"><div class="placeholder" id="portrait">AI 生成的暖色 R&B 舞台氛围照</div></figure>
+<article class="layer sheet" style="--x:455;--y:45;--w:440;--h:570;--r:-2deg;--z:6"><h1>Me &amp; R&amp;B</h1><p>WELCOME TO MY LISTENING ARCHIVE</p><dl><div><dt>NAME</dt><dd class="sheet-name"><span id="name"></span><button type="button" class="story-link" id="openProfile" aria-haspopup="dialog">About Me</button></dd></div><div><dt>GENRE</dt><dd>Rhythm &amp; Blues</dd></div><div><dt>FIRST TRACK</dt><dd id="first"></dd></div><div><dt>LISTENING NOTES</dt><dd>那些反复播放的夜晚</dd></div></dl></article>
+<figure class="layer polaroid mono" style="--x:655;--y:35;--w:275;--h:232;--r:9deg;--z:8"><div class="placeholder" id="snapshot">舞台上的 Peace and Love 字样</div></figure>
+</div>
+<div class="stage about-stage" id="aboutStage" aria-label="My R&amp;B Story">
+  <img class="layer signature about-signature" src="assets/signature.png" alt="" style="--x:0;--w:1280;--z:1">
+  <article class="layer about-paper clippings" style="--x:88;--y:36;--w:406;--h:590;--r:-8deg;--z:3">
+    <h2>FROM MY LISTENING ARCHIVE</h2><ol id="clippingGrid"></ol>
+  </article>
+  <article class="layer about-paper bio" style="--x:475;--y:86;--w:372;--h:490;--r:1deg;--z:5">
+    <h2 class="editorial-title">My R&amp;B Story</h2><h3 class="story-heading">从《天天》开始，慢慢听见更多</h3><p class="intro" id="aboutText" tabindex="0" aria-label="听歌故事正文"></p><a href="#tracks">EXPLORE TRACK NOTES</a>
+  </article>
+  <article class="layer about-paper index-paper" style="--x:863;--y:64;--w:221;--h:525;--r:12deg;--z:2">
+    <div><h2>ON REPEAT</h2><p>深夜单曲循环<br>散步时的耳机<br>第一次听懂的副歌</p></div>
+    <div><h2>IN THE ARCHIVE</h2><p>唱片与演出<br>照片与封面<br>我的私人听歌笔记</p></div>
+  </article>
+  <div class="layer pink-paper" aria-hidden="true" style="--x:1028;--y:235;--w:190;--h:237;--r:-6deg;--z:3"></div>
+</div></div><div id="about" class="about-anchor"></div></section>
+<div class="chapter-pause chapter-pause--story" aria-hidden="true"></div>
+<section class="tracks" id="tracks"><h2 class="editorial-title">Track Notes</h2><div id="cards"></div></section>
+<div class="chapter-pause chapter-pause--tracks" aria-hidden="true"></div>
+<section id="albums" class="scroll-scene album-scene" aria-labelledby="albumHeading">
+  <div class="scene-pin album-pin">
+    <div class="album-intro"><h2 id="albumHeading" class="editorial-title">Favorite Albums</h2><p id="albumIntro"></p></div>
+    <div class="album-window"><div class="album-reel" id="albumReel"></div></div>
+  </div>
+</section>
+<div class="chapter-pause chapter-pause--albums" aria-hidden="true"></div>
+<section class="gallery-section" id="gallery"><h2 class="editorial-title">Media Collage</h2><div class="stage gallery" id="galleryStage" data-reveal>
+<figure class="layer camera-group" style="--x:103;--y:-43;--w:547;--h:451;--z:5">
+  <div class="placeholder layer screen" id="cameraScreen"><span>方大同 · 舞台影像</span></div>
+  <img id="cameraBody" class="camera-body" src="assets/09cf9ac0-4cf8-4c54-951d-cb3598efbe67.webp" alt="">
+  <figcaption class="camera-caption">Khalil Fong · On Stage</figcaption>
+</figure>
+<figure class="layer polaroid gallery-print" style="--x:992;--y:43;--w:249;--h:214;--r:-5deg;--z:4"><div class="placeholder" id="galleryOne">听歌照片</div><figcaption>David Tao · Portrait</figcaption></figure>
+<figure class="layer polaroid mono gallery-print" style="--x:60;--y:339;--w:294;--h:234;--r:-5deg;--z:4"><div class="placeholder" id="galleryTwo">演出瞬间</div><figcaption>Khalil Fong · Guitar</figcaption></figure>
+<figure class="layer photo" style="--x:638;--y:58;--w:177;--h:213;--r:-8deg;--z:3"><div class="placeholder" id="galleryThree">陶喆 I’m O.K. 专辑封面</div></figure>
+<figure class="layer photo gallery-caption-print" style="--x:745;--y:78;--w:193;--h:137;--r:9deg;--z:4"><div class="placeholder" id="galleryFour">方大同 爱爱爱 专辑封面</div><figcaption>This Love · Cover</figcaption></figure>
+<figure class="layer polaroid gallery-print" style="--x:298;--y:411;--w:224;--h:259;--r:-6deg;--z:5"><div class="placeholder" id="galleryFive">方大同演出近景</div><figcaption>Khalil Fong · Close Up</figcaption></figure>
+<figure class="layer gallery-film" style="--x:778;--y:385;--w:347;--h:229;--r:1deg;--z:5"><div class="placeholder" id="galleryFilm">视频位置</div><figcaption id="galleryFilmCaption"></figcaption></figure>
+</div><div class="media-wall" id="mediaWall"></div></section>
+<section id="contact" class="scroll-scene contact-scene" aria-label="联系">
+  <div class="scene-pin contact-pin"><div class="stage contact" id="contactStage"><h2 class="editorial-title contact-title">Contact</h2>
+    <article class="layer contact-note envelope-letter" id="contactCard" style="--x:190;--y:90;--w:310;--h:188;--r:-11deg;--z:4">
+      <strong id="contactName"></strong><div id="contactText"></div>
+    </article>
+    <article class="layer envelope-message envelope-letter" id="contactMessage" style="--x:505;--y:180;--w:275;--h:139;--r:-24deg;--z:4"><p id="recommendPrompt"></p><button type="button" id="recommendSong">Recommend a track</button></article>
+    <figure class="layer polaroid envelope-letter" id="contactPhoto" style="--x:821;--y:64;--w:294;--h:245;--r:9deg;--z:4"><div class="placeholder" id="letterPhoto">联系页照片</div></figure>
+    <img class="layer signature contact-signature" src="assets/signature.png" alt="" style="--x:12;--y:395;--w:1256;--h:218;--z:0">
+  </div></div>
+</section>
+</main>
+<dialog id="details" aria-label="曲目详情"><button class="close" aria-label="关闭">×</button><div id="detailContent"></div></dialog>
+<script src="content.js"></script>
+<script>
+const assetRoot = 'assets/';
+function layer(parent, id, [x,y,w,h,z,r=0]) {
+  const img = document.createElement('img');
+  img.src = portfolio.decorations[id] || assetRoot + id;
+  img.alt = '';
+  img.className = 'layer';
+  img.style.cssText = `--x:${x};--y:${y};--w:${w};--h:${h};--z:${z};--r:${r}deg`;
+  document.getElementById(parent).append(img);
+  return img;
+}
+const star = 'a62e1667-aab6-4dcb-b393-b462cc92886c.webp';
+[
+ ['e3272fcf-3ac8-41eb-a11e-e4005f6e0e6f.webp',[66,0,1132,732,1]],
+ [star,[98,67,28,27,12,-2]], [star,[112,92,47,46,12,-2]],
+ [star,[1130,218,47,46,12,-2]], [star,[1068,237,79,76,12,20]],
+ ['a908312c-d363-49d7-848c-68490e50732e.webp',[78,367,179,122,13]],
+ ['419ad0f4-fa0d-4ec7-b6c3-80d4fc7442fd.webp',[883,416,208,162,5,-13]],
+ ['3ce413bf-9934-4ba0-8bee-09ce1661ec1d.webp',[185,425,300,210,13,-13]],
+ ['259de972-61c0-43fc-8c47-566a65963639.webp',[859,32,40,107,10,9]],
+ ['8b3d4bc0-6d75-446b-a6c7-5e0c4ed1abb8.webp',[991,138,85,89,11,32]]
+].forEach(args => layer('hero', ...args));
+[
+ ['8ce34ee6-9b53-44ac-9d03-7c60617fd860.webp',[8,42,253,319,2]],
+ ['77b8ff38-387d-4e6d-a54c-a1c1ea51a760.webp',[886,231,214,183,6]],
+ ['cef11562-7eb6-41d7-abe8-a5b372d70a74.webp',[641,307,148,167,6]],
+ ['457ed38f-348d-49b6-90fe-49528233d00f.webp',[1091,340,185,290,6]],
+ ['99a53b6b-9fc1-4e7b-a21a-9d18e0dc14d4.webp',[552,426,149,181,7]],
+ ['a908312c-d363-49d7-848c-68490e50732e.webp',[143,510,127,87,7,-10]]
+].forEach(args => layer('galleryStage', ...args));
+[
+ ['1c50b31b-74e7-450c-8e31-8909a6c1a119.webp',[311,-64,665,663,1]],
+ ['e12ed174-d804-4040-b504-f8981704dd46.webp',[333,-14,614,564,2]],
+ ['d1cfa013-e39b-404c-ae54-ac9b73b73aea.webp',[364,195,556,372,5]],
+ ['ce4c4f80-428c-46da-b499-c0475e72621a.webp',[375,296,284,278,6]]
+].forEach((args, index) => {
+  const image = layer('contactStage', ...args);
+  if (index === 1 || index === 3) image.classList.add('envelope-letter');
+});
+const byId = id => document.getElementById(id);
+if (portfolio.decorations.camera) byId('cameraBody').src = portfolio.decorations.camera;
+[
+ [25,217,52,50,8,-12], [68,260,29,28,8,3],
+ [1154,174,42,41,8,-6], [1181,216,65,63,8,13]
+].forEach(position => layer('aboutStage', star, position));
+portfolio.clippings.forEach(({ label, image }, index) => {
+  const item = document.createElement('li');
+  const caption = document.createElement('span');
+  caption.textContent = String(index + 1).padStart(2,'0') + '. ' + label;
+  item.append(caption);
+  const shot = document.createElement(image ? 'img' : 'div');
+  if (image) { shot.src = image; shot.alt = ''; }
+  else { shot.className = 'clipping-placeholder'; shot.textContent = label; }
+  item.append(shot);
+  byId('clippingGrid').append(item);
+});
+byId('name').textContent = portfolio.name;
+byId('first').textContent = portfolio.first;
+byId('aboutText').textContent = portfolio.about;
+byId('contactName').textContent = portfolio.name;
+byId('recommendPrompt').textContent = portfolio.contactMessage;
+for (const { label, url } of portfolio.socials) {
+  if (!url) continue;
+  const link = document.createElement('a');
+  link.href = url;
+  link.textContent = label;
+  byId('contactText').append(link);
+}
+if (portfolio.email) {
+  const email = document.createElement('a');
+  email.href = 'mailto:' + portfolio.email;
+  email.textContent = portfolio.email;
+  byId('contactText').append(email);
+}
+for (const [id, src] of Object.entries(portfolio.photos)) {
+  if (!src) continue;
+  const photo = document.createElement('img');
+  photo.src = src;
+  photo.alt = byId(id).textContent.trim();
+  if (id === 'cameraScreen') byId(id).prepend(photo);
+  else byId(id).replaceChildren(photo);
+}
+const dialog = byId('details');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+function trackCard(track, index, expanded) {
+  const card = document.createElement(expanded ? 'article' : 'button');
+  card.className = 'card';
+  if (!expanded) card.dataset.reveal = '';
+  card.innerHTML = '<span class="cover placeholder"></span><span class="card-copy"><span class="card-title"></span><span class="card-number"></span><span class="card-text"></span><span class="card-meta"></span></span>';
+  const cover = card.querySelector('.cover');
+  if (track.image) {
+    const image = document.createElement('img');
+    image.alt = '';
+    image.src = reducedMotion.matches && track.image === 'assets/reference-track-2.gif'
+      ? 'assets/reference-track-2.jpg' : track.image;
+    cover.append(image);
+  } else cover.textContent = String(index+1).padStart(2,'0') + ' / R&B';
+  card.querySelector('.card-number').textContent = String(index + 1).padStart(2,'0') + '.';
+  card.querySelector('.card-title').textContent = track.title;
+  card.querySelector('.card-text').textContent = expanded ? track.story : track.summary;
+  const metadata = card.querySelector('.card-meta');
+  metadata.textContent = track.artist;
+  if (expanded && track.listen) {
+    const listen = document.createElement('a');
+    listen.className = 'listen';
+    listen.href = track.listen;
+    listen.target = '_blank';
+    listen.rel = 'noopener noreferrer';
+    listen.textContent = '去听这首歌';
+    metadata.append(document.createElement('br'), listen);
+  }
+  if (!expanded) card.addEventListener('click', () => {
+    openTrack(index);
+  });
+  return card;
+}
+const sides = new Map();
+portfolio.tracks.forEach((track, index) => {
+  const side = track.side || (index < 4 ? 'A' : 'B');
+  if (!sides.has(side)) {
+    const section = document.createElement('section');
+    section.className = 'tape-side';
+    const heading = document.createElement('h3');
+    const label = document.createElement('span');
+    label.textContent = 'SIDE ' + side;
+    heading.append(label, portfolio.tapeSides[side] || '');
+    const cards = document.createElement('div');
+    cards.className = 'cards';
+    section.append(heading, cards);
+    byId('cards').append(section);
+    sides.set(side, cards);
+  }
+  sides.get(side).append(trackCard(track, index, false));
+});
+
+let detailOrigin = null;
+let detailKind = '';
+let detailStep = null;
+let closeTimer = 0;
+function stopMedia(root) {
+  root.querySelectorAll('audio, video').forEach(player => player.pause());
+  root.querySelectorAll('iframe').forEach(frame => frame.src = 'about:blank');
+}
+function openDetail(content, label, kind = '') {
+  if (dialog.classList.contains('closing')) return;
+  const wasOpen = dialog.open;
+  if (!wasOpen) detailOrigin = document.activeElement;
+  stopMedia(byId('detailContent'));
+  detailKind = kind;
+  detailStep = null;
+  dialog.classList.toggle('profile-dialog', content.classList.contains('profile-detail'));
+  dialog.classList.toggle('photo-dialog', kind === 'photo');
+  dialog.classList.toggle('track-dialog', kind === 'track');
+  dialog.classList.toggle('playlist-dialog', kind === 'playlist');
+  byId('detailContent').replaceChildren(content);
+  dialog.setAttribute('aria-label', label);
+  dialog.scrollTop = 0;
+  if (!wasOpen) {
+    document.documentElement.classList.add('detail-open');
+    dialog.showModal();
+    if (detailOrigin instanceof HTMLElement) {
+      const source = detailOrigin.getBoundingClientRect();
+      const target = dialog.getBoundingClientRect();
+      dialog.style.setProperty('--return-x', (source.x + source.width / 2 - target.x - target.width / 2) + 'px');
+      dialog.style.setProperty('--return-y', (source.y + source.height / 2 - target.y - target.height / 2) + 'px');
+    }
+  }
+}
+dialog.addEventListener('close', () => {
+  clearTimeout(closeTimer);
+  stopMedia(byId('detailContent'));
+  byId('detailContent').replaceChildren();
+  dialog.classList.remove('closing');
+  document.documentElement.classList.remove('detail-open');
+  detailKind = '';
+  detailStep = null;
+  document.getElementById('giftPlaylist')?.classList.remove('gift-open');
+  if (detailOrigin?.isConnected) detailOrigin.focus({preventScroll: true});
+});
+function closeDetail() {
+  if (!dialog.open || dialog.classList.contains('closing')) return;
+  stopMedia(byId('detailContent'));
+  if (reducedMotion.matches) { dialog.close(); return; }
+  dialog.classList.add('closing');
+  closeTimer = setTimeout(() => dialog.close(), 205);
+}
+dialog.querySelector('.close').addEventListener('click', closeDetail);
+dialog.addEventListener('click', event => { if (event.target === dialog) closeDetail(); });
+dialog.addEventListener('cancel', event => { event.preventDefault(); closeDetail(); });
+if ('IntersectionObserver' in window && !reducedMotion.matches) {
+  const reveal = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.dataset.reveal = 'visible';
+      reveal.unobserve(entry.target);
+    }
+  }, {threshold: .08});
+  document.querySelectorAll('[data-reveal]').forEach(element => {
+    element.dataset.reveal = 'pending';
+    reveal.observe(element);
+  });
+}
+</script>
+<script src="scroll-scenes.js"></script>
+<script src="recent-tracks.js"></script>
+<script src="repeat-player.js"></script>
+<script src="enhancements.js"></script>
+<script src="scrapbook.js"></script>
+<script src="contact.js"></script>
+<script src="track-editorial.js"></script>
+<script src="album-polish.js"></script>
+<script src="content-intros.js"></script>
+</html>

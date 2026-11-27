@@ -1,0 +1,60 @@
+/* Scoped to the recent-five insert; the rest of the archive keeps its original layout. */
+.rotation-section{--rp-rose:#84505e;--rp-pink:#ecd0d1;position:relative;width:calc(100% - 48px);max-width:1200px;margin:0 auto 90px;background:var(--grain),#f3ecdc;color:#392e29;border:1px solid #a88e6c33;box-shadow:0 7px 24px #3a2a2017;overflow:hidden}
+.rotation-header{padding:45px 52px 15px;display:flex;align-items:flex-end;justify-content:space-between;gap:25px;position:relative;z-index:2}
+.rotation-eyebrow{font:10px/1.5 Arial,sans-serif;letter-spacing:.23em;color:#8d6c64;margin-bottom:14px}
+.rotation-header h2{font:400 clamp(40px,5.8vw,74px)/.96 Georgia,'Times New Roman',serif;letter-spacing:-.055em;color:#80515a}
+.rotation-header h2 span{font-style:italic;display:block;margin-left:83px}
+.rotation-caption{text-align:right;padding-bottom:10px}.rotation-caption>span{font:italic 17px Georgia,serif;color:#8a695f}.rotation-caption p{font-size:13px;margin:12px 0 10px;letter-spacing:.07em}.rotation-caption small{font-size:11px;color:#8d7768}
+.rotation-stage{display:grid;grid-template-columns:1.1fr 1fr;min-height:680px;align-items:center;position:relative}
+.record-window{position:relative;height:680px;overflow:hidden;isolation:isolate}
+.vinyl-disc{width:660px;height:660px;position:absolute;right:30px;top:10px;border-radius:50%;background:repeating-radial-gradient(circle at center,transparent 0 2px,#ffffff0c 2.3px 2.9px,transparent 3.3px 4px),conic-gradient(from 15deg,#151313,#34312e 12%,#111010 25%,#3d3a36 35%,#131212 45%,#181716 60%,#48413b 68%,#171615 77%,#32302e 88%,#151313);box-shadow:inset 0 0 0 3px #655b51,inset 0 0 0 8px #151313,6px 12px 16px #392b2530}
+.record-label{position:absolute;inset:34%;border-radius:50%;background:var(--grain),#b67f87;border:8px double #b89191;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:20px;box-shadow:0 0 0 8px #151313,0 0 0 9px #85776e}
+.record-label>span{font:italic 25px Georgia,serif;color:#f8e9d8;letter-spacing:-.04em}.record-label i{width:14px;height:14px;border-radius:50%;background:#ede4cd;box-shadow:0 0 0 3px #61414955,inset 0 1px 3px #321e18}.record-label small{font:8px Arial,sans-serif;letter-spacing:.15em;color:#f4e2d4}
+.record-tracks{position:absolute;inset:30px 35px 30px 0}
+.record-track{position:absolute;left:var(--track-x);top:var(--track-y);transform:translate(-50%,-50%) rotate(var(--track-tilt));width:108px;padding:6px 6px 9px;border:0;background:var(--track-color);box-shadow:2px 5px 9px #0007;cursor:pointer;color:#fff9ef;transition:transform .3s,box-shadow .3s;z-index:2;font:inherit;text-align:center}
+.record-track img{display:block;width:100%;aspect-ratio:1;object-fit:cover;filter:saturate(.82)}
+.record-track-number{position:absolute;right:calc(100% + 10px);top:4px;color:var(--track-color);font:bold 20px Georgia,serif}
+.record-track-title{display:block;font-size:10px;line-height:1.25;padding-top:7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.record-track[aria-pressed=true],.record-track:hover{transform:translate(-50%,-50%) rotate(0) scale(1.1);box-shadow:4px 9px 18px #0008;z-index:3}
+.record-track[aria-pressed=true]::after{content:'↗';position:absolute;right:-12px;top:-12px;width:25px;height:25px;border-radius:50%;background:#f8efdf;color:#84505e;display:grid;place-items:center;border:1px solid #b69785}
+.record-track.is-sounding .record-track-title::before{content:'♪ ';}
+.record-side{position:absolute;left:16px;bottom:22px;font:9px/1.6 Arial,sans-serif;letter-spacing:.2em;color:#bba89b;writing-mode:vertical-rl;transform:rotate(180deg)}
+.rotation-player-space{padding:15px 50px 35px 10px;display:grid;place-items:center;min-width:0}
+.rotation-player{width:100%;max-width:350px;border-radius:35px;background:linear-gradient(145deg,#905c68,#754451);border:8px solid #dcafb7;color:#f7e7de;padding:20px 22px 16px;box-shadow:4px 14px 25px #65443b29;position:relative;will-change:transform}
+.rotation-player::after{content:'';position:absolute;inset:0;background:var(--grain);opacity:.14;pointer-events:none;border-radius:26px}
+.rp-top{display:flex;justify-content:space-between;font:8px/1.4 Arial,sans-serif;letter-spacing:.13em;color:#dfbbc0;margin:0 0 14px;gap:4px}
+.rp-art-wrap{position:relative;rotate:-1deg}.rp-art{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:7px;box-shadow:0 7px 14px #311c2633}.rp-art-label{position:absolute;bottom:-7px;right:10px;background:#f2e3cc;color:#80515a;padding:5px 9px;font:8px Arial,sans-serif;letter-spacing:.15em;rotate:-3deg}
+.rp-track-info{margin:20px 0 16px;min-height:47px}.rp-title{font:400 22px/1.25 Georgia,'Songti SC',serif;margin:0 0 5px}.rp-artist{font:11px/1.4 Arial,'PingFang SC',sans-serif;color:#dfbdc0}
+.rp-timeline>div{display:flex;justify-content:space-between;gap:8px;margin-top:6px;font:10px Arial,sans-serif;color:#e0bbc1;font-variant-numeric:tabular-nums}.rp-status{font-size:9px;text-align:center;max-width:70%}
+.rotation-player input[type=range]{appearance:none;-webkit-appearance:none;display:block;padding:0;border:0;width:100%;height:4px;border-radius:10px;background:#bd8d9a;cursor:pointer;accent-color:#f4d5dc;margin:0}
+.rotation-player input[type=range]::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:9px;height:9px;border-radius:50%;background:#f7dbdf;border:0}.rotation-player input[type=range]::-moz-range-thumb{width:9px;height:9px;border-radius:50%;background:#f7dbdf;border:0}.rotation-player .rp-seek{background:linear-gradient(to right,#f6d4dc var(--progress,0%),#b68a96 var(--progress,0%))}.rotation-player input:disabled{cursor:default}
+.rp-controls{display:flex;align-items:center;justify-content:center;gap:33px;margin:15px 0 14px}.rotation-player button{padding:0;border:0;color:#fff4e9;background:transparent;cursor:pointer;display:grid;place-items:center;width:29px;height:32px;transition:scale .15s}.rotation-player button:hover{scale:1.1}.rotation-player button svg{width:100%;height:100%}.rp-previous svg{rotate:180deg}.rotation-player .rp-play{width:39px;height:39px}.rp-volume{display:flex;align-items:center;gap:12px}.rp-volume .rp-mute{width:18px;height:22px;flex-shrink:0;color:#e9bbc8}.rp-volume .is-muted{opacity:.45}.rp-volume>span{font-size:15px;color:#deb2bd}
+.rp-footer{border-top:1px solid #b887954d;padding-top:12px;margin-top:16px;display:flex;flex-direction:column;gap:7px;font:8px/1.5 Arial,'PingFang SC',sans-serif;color:#dbb8bb}.rp-footer a{font-size:10px;color:#fff1e3;text-decoration:underline;text-underline-offset:3px}
+.rotation-bottom{display:flex;justify-content:space-between;margin:0 45px;padding:18px 0 24px;border-top:1px solid #ae958047;gap:15px;color:#8b7165;font:9px/1.6 Arial,'PingFang SC',sans-serif;letter-spacing:.12em}.rotation-bottom>span:last-child{font-size:11px;letter-spacing:.04em}.rotation-bottom i{font:20px Georgia,serif;color:#9e6472;margin-left:8px}
+.rotation-section :focus-visible{outline:2px solid #ad7c84;outline-offset:5px}.rotation-player :focus-visible{outline-color:#ffe8c5}
+@media(min-width:1250px){.record-window{height:710px}.vinyl-disc{width:710px;height:710px;right:35px;top:0}.rotation-stage{min-height:710px}}
+@media(max-width:850px){.rotation-header{padding:30px 28px 15px}.rotation-header h2{font-size:52px}.rotation-caption p{max-width:170px;line-height:1.7}.rotation-stage{grid-template-columns:1fr 1fr;min-height:590px}.record-window{height:590px}.vinyl-disc{width:575px;height:575px;right:15px}.record-tracks{inset:28px 10px 28px 0}.record-track{width:88px}.record-track-number{font-size:17px;right:calc(100% + 6px)}.record-track-title{font-size:9px}.rotation-player-space{padding:15px 23px 20px 12px}.rotation-player{padding:18px 16px 14px;border-width:6px;border-radius:28px}.rp-controls{gap:22px}.rp-title{font-size:19px}.rotation-bottom{margin:0 25px}}
+@media(max-width:600px){.rotation-section{width:calc(100% - 24px);margin-bottom:45px}.rotation-header{align-items:start;gap:12px;padding:28px 22px 12px}.rotation-eyebrow{font-size:8px;letter-spacing:.12em;margin-bottom:12px}.rotation-header h2{font-size:43px}.rotation-header h2 span{margin-left:44px}.rotation-caption{max-width:110px;padding-top:20px}.rotation-caption>span{font-size:12px}.rotation-caption p{font-size:10px;line-height:1.7}.rotation-caption small{font-size:9px}.rotation-stage{grid-template-columns:minmax(0,.85fr) minmax(0,1fr);min-height:480px;align-items:center}.record-window{height:480px}.vinyl-disc{width:460px;height:460px;right:8px;top:10px}.record-tracks{inset:28px 0}.record-track{width:69px;padding:4px 4px 6px}.record-track-number{font-size:13px;right:calc(100% + 4px)}.record-track-title{font-size:8px;padding-top:5px}.record-track[aria-pressed=true]::after{width:18px;height:18px;font-size:12px;right:-7px;top:-7px}.rotation-player-space{padding:8px 12px 12px 6px}.rotation-player{padding:13px 10px 12px;border-width:5px;border-radius:22px}.rp-top{font-size:6px;letter-spacing:.04em;margin-bottom:10px}.rp-track-info{margin:15px 0 11px;min-height:47px}.rp-title{font-size:16px}.rp-artist{font-size:9px}.rp-controls{gap:15px;margin:12px 0}.rotation-player button{width:22px;height:25px}.rotation-player .rp-play{width:30px;height:30px}.rp-timeline>div{font-size:8px;gap:3px;flex-wrap:wrap}.rp-status{order:3;flex-basis:100%;max-width:100%;font-size:8px}.rp-duration{margin-left:auto}.rp-volume{gap:8px}.rp-footer{font-size:7px;padding-top:9px;margin-top:12px}.rp-footer a{font-size:9px}.rotation-bottom{margin:0 20px;padding:14px 0 18px;font-size:7px;gap:12px}.rotation-bottom>span:last-child{font-size:9px;max-width:140px}.record-side{font-size:7px;left:9px;bottom:12px}.record-label>span{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.rotation-section *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* Keep the right half of the record visible, with the centre label tucked off-page. */
+@media(min-width:851px){.vinyl-disc{right:calc(100% - 400px)}.record-tracks{right:85px}.record-track:nth-child(1),.record-track:nth-child(5){left:43%}.record-track:nth-child(2),.record-track:nth-child(4){left:67%}.record-track:nth-child(3){left:76%}}
+@media(min-width:1250px){.vinyl-disc{right:calc(100% - 425px)}}
+
+/* Approved scrapbook decorations: imagegen background plate, 2026-11-27.
+   The image contains only paper/lettering/ornaments. All music UI remains live HTML. */
+.rotation-stage{
+  background-image:url("media/rotation-scrapbook-background.png");
+  background-size:100% 100%;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+@media(max-width:850px){
+  .rotation-stage{
+    background-image:linear-gradient(#f3ecdc55,#f3ecdc55),url("media/rotation-scrapbook-background.png");
+  }
+}
+@media(max-width:600px){
+  .rotation-stage{
+    background-image:linear-gradient(#f3ecdca6,#f3ecdca6),url("media/rotation-scrapbook-background.png");
+  }
+}

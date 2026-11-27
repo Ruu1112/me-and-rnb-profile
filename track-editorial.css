@@ -1,0 +1,36 @@
+/* Liner-note cards, fully expanded in a two-column grid. Dialog styles stay separate. */
+#tracks.editorial-tracks{max-width:1440px;margin:0 auto;padding:64px clamp(20px,3.3vw,58px) 50px;color:#1d1b18}
+#tracks .te-eyebrow{margin:0 0 10px;color:#8b535c;font:11px/1.5 Arial,sans-serif;letter-spacing:.32em}
+#tracks.editorial-tracks>h2{font:italic 400 clamp(46px,6.7vw,88px)/1.08 Georgia,'Times New Roman',serif;letter-spacing:-.055em;margin:0 0 20px}
+#tracks .te-group+.te-group{margin-top:65px}
+#tracks .te-toolbar{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:0 0 23px;margin:0 0 28px;border-bottom:1px solid #93847177}
+#tracks .te-side-title{padding:0;margin:0;border:0;max-width:75%;font:400 clamp(15px,1.6vw,22px)/1.6 'Songti SC','STSong',Georgia,serif}
+#tracks .te-side-label{font:10px/1.5 Arial,sans-serif;letter-spacing:.15em;white-space:nowrap;color:#776e62}
+#tracks .te-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:stretch}
+#tracks .te-card{appearance:none;min-width:0;width:100%;display:grid;grid-template-columns:41% minmax(0,1fr);gap:22px;padding:16px 20px 16px 16px;border:1px solid #fff8ed;background:#fcfaf5;box-shadow:0 4px 12px #3b302216;border-radius:0;text-align:left;color:inherit;font:inherit;cursor:pointer;min-height:350px;transition:background .2s,box-shadow .2s}
+#tracks .te-card:hover{background:#fffdfa;box-shadow:0 6px 16px #3b302225}
+#tracks .te-card>span,#tracks .te-copy>span,#tracks .te-prose>span{display:block}
+#tracks .te-visual{display:flex!important;flex-direction:column;justify-content:center;gap:20px;padding:18px 10px 14px;background:#eeebe5;min-width:0;align-self:stretch}
+#tracks .te-artwork{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+#tracks .te-art-caption{font:8px/1.65 Arial,'PingFang SC',sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-top:auto;padding-top:5px;color:#554e45;overflow-wrap:anywhere}
+#tracks .te-copy{display:flex!important;flex-direction:column;position:relative;padding:5px 0 2px;min-width:0}
+#tracks .te-card-top{display:flex!important;justify-content:space-between;gap:10px;align-items:start;margin-bottom:12px}
+#tracks .te-category{color:#8a4d57;font:9px/1.5 Arial,sans-serif;letter-spacing:.12em}
+#tracks .te-number{font:bold 13px/1.1 Arial,sans-serif;color:#22201c;white-space:nowrap}
+#tracks .te-track-title{font:600 clamp(24px,2.3vw,33px)/1.2 'PingFang SC','Helvetica Neue',Arial,sans-serif;letter-spacing:-.045em;overflow-wrap:anywhere;margin-bottom:9px}
+#tracks .te-metadata{font:11px/1.5 'Songti SC',Georgia,serif;color:#4b443b}
+#tracks .te-prose{margin:auto 0;padding:24px 0;display:flex!important;flex-direction:column;justify-content:center;gap:22px}
+#tracks .te-summary{font:400 15px/1.85 'Songti SC','STSong',Georgia,serif;text-wrap:pretty}
+#tracks .te-personal-note{font:italic 12px/1.8 'Kaiti SC','STKaiti',Georgia,serif;color:#866557}
+#tracks .te-card-footer{display:flex!important;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:9px;border-top:1px solid #b5a99b88;padding-top:12px;margin-top:5px}
+#tracks .te-tags{font:9px/1.5 Arial,'PingFang SC',sans-serif;letter-spacing:.06em;color:#776e62}
+#tracks .te-read{font:11px/1.5 'PingFang SC',Arial,sans-serif;white-space:nowrap}
+#tracks .te-card:focus-visible{outline:2px solid #935e68;outline-offset:3px}
+@media(max-width:1100px) and (min-width:701px){#tracks .te-card{grid-template-columns:1fr;gap:20px;min-height:0;padding:16px 20px 22px}#tracks .te-visual{padding:20px 24px 12px;align-items:center;gap:15px}#tracks .te-artwork{max-width:240px}#tracks .te-art-caption{align-self:flex-start}#tracks .te-copy{padding:0}#tracks .te-prose{padding:23px 0}#tracks .te-card-footer{margin-top:auto}}
+@media(max-width:700px){
+ #tracks.editorial-tracks{padding:40px 18px 28px}#tracks .te-eyebrow{font-size:9px;letter-spacing:.23em}#tracks.editorial-tracks>h2{font-size:49px;margin-bottom:18px}
+ #tracks .te-toolbar{align-items:center;gap:16px;padding-bottom:16px;margin-bottom:20px}#tracks .te-side-title{font-size:14px;line-height:1.7}#tracks .te-side-label{font-size:8px;letter-spacing:.08em}
+ #tracks .te-grid{grid-template-columns:minmax(0,1fr);gap:22px}#tracks .te-card{grid-template-columns:1fr;gap:20px;min-height:0;padding:13px 16px 19px}
+ #tracks .te-visual{padding:16px 20px 12px;gap:13px;align-items:center}#tracks .te-artwork{max-width:240px}#tracks .te-art-caption{font-size:8px;padding-top:0;align-self:flex-start}#tracks .te-copy{padding:0 2px}#tracks .te-card-top{margin-bottom:9px}#tracks .te-track-title{font-size:29px}#tracks .te-summary{font-size:14px;line-height:1.85}#tracks .te-prose{padding:22px 0;gap:16px}#tracks .te-card-footer{margin-top:auto;padding-top:12px;gap:8px}#tracks .te-group+.te-group{margin-top:48px}
+}
+@media(prefers-reduced-motion:reduce){#tracks .te-card{transition:none}}

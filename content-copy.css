@@ -1,0 +1,15 @@
+/* Reading styles only: retain the established layout, colours and heading system. */
+.section-lead{font:400 14px/1.95 var(--cn-body,'Songti SC'),serif;color:#64574b;text-wrap:pretty;max-width:78ch}
+#tracks .tracks-lead{margin:0 0 32px}
+#tracks .te-side-intro{font-size:13px;margin:-10px 0 25px;max-width:85ch;color:#827061}
+#nowPlaying .rotation-lead{margin:0 52px 20px;max-width:74ch;font-size:13px}
+#gallery .gallery-lead{margin:14px 3% 16px;max-width:78ch}
+main>.contact-lead{width:calc(100% - 72px);max-width:900px;margin:24px auto 0}
+.rp-note{font:10px/1.8 Arial,'PingFang SC',sans-serif;color:#e8cbd0;margin:0 0 14px;text-wrap:pretty}
+.track-listening-guide{margin-top:22px;padding:18px 20px;border-top:1px solid #a58c6f55;background:#e9dfce55}
+.track-listening-guide h3{font:400 18px/1.5 var(--cn-title,'Songti SC'),serif;margin:0 0 10px}
+.track-listening-guide ol{margin:0;padding-left:1.5em;font:14px/1.85 var(--cn-body,'Songti SC'),serif;color:#625347}
+.track-listening-guide li+li{margin-top:5px}
+.liner-copy .album-description{font:14px/1.9 var(--cn-body,'Songti SC'),serif;color:#6d594c;margin:18px 0 22px}
+.liner-copy .liner-artist{font-size:13px;color:#8c7060}
+@media(max-width:650px){.section-lead{font-size:13px;line-height:1.85}#tracks .tracks-lead{margin-bottom:25px}#tracks .te-side-intro{font-size:12px;margin-bottom:20px}#nowPlaying .rotation-lead{font-size:12px;margin:0 22px 16px}#gallery .gallery-lead{margin-inline:18px}main>.contact-lead{width:calc(100% - 36px);font-size:13px}.rp-note{font-size:9px;line-height:1.7}.track-listening-guide{padding:14px}.track-listening-guide ol{font-size:13px}}

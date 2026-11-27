@@ -1,0 +1,19 @@
+/* Approved ivory letter and lace treatment; the album reel keeps its original interactions. */
+#albums .album-pin{grid-template-columns:minmax(260px,29%) minmax(0,1fr);column-gap:3.5%}
+#albums .album-index{border:0;transform:none;box-shadow:none;background:url('media/album-letter-frame.png') center / 100% 100% no-repeat;min-height:565px;padding:82px 13% 44px;gap:12px;align-self:center;isolation:isolate}
+#albums .album-index::before,#albums .album-index::after{display:none}
+#albums .album-index .index-label{font:9px/1.5 Georgia,serif;letter-spacing:.1em;color:#9a6871;width:72%;padding-top:0}
+#albums .album-index h3{border:0;background:none;box-shadow:none;padding:0 0 14px;margin:0;width:68%;text-align:left;font:400 clamp(25px,2.45vw,36px)/1.28 'Songti SC','STSong',Georgia,serif;letter-spacing:.04em;color:#352b25;position:relative}
+#albums .album-index h3::after{content:'';position:absolute;bottom:0;left:0;width:85%;border-top:1px solid #b68a886e}
+#albums .album-index #albumIntro{font:400 clamp(12px,1.07vw,15px)/1.9 'Songti SC','STSong',Georgia,serif;color:#3e342c;margin:3px 0 1px;padding:0;width:100%;text-wrap:pretty}
+#albums .album-index ol{background:none;margin:3px 0 0;padding:0;width:100%}
+#albums .album-index li{font:12px/1.5 'Songti SC',Georgia,serif;padding:7px 0;border-bottom:1px solid #b99a8270;white-space:normal}
+#albums .album-index li::before{color:#a36e78;margin-right:12px;font:italic 12px Georgia,serif}
+#albums .album-collection-count{font:7px/1.5 Arial,sans-serif;letter-spacing:.13em;color:#998474;margin-top:0}
+#albums .album-index .index-signature{font:italic 23px/1.2 'Snell Roundhand','Apple Chancery',Georgia,serif;text-align:center;color:#997453;margin-top:auto;white-space:nowrap;padding-top:1px}
+#albums .album-window{padding:12px 0 58px;align-self:center}
+#albums .album-window::after{content:'';height:62px;left:0;right:0;bottom:0;padding:0;border:0;box-shadow:none;background:url('media/album-lace-trim.png') left center / auto 94px repeat-x;pointer-events:none}
+@media(min-width:1700px){#albums .album-index{padding-top:95px;padding-bottom:55px;min-height:640px;gap:15px}#albums .album-index #albumIntro{font-size:16px}#albums .album-index li{font-size:14px;padding-block:9px}#albums .album-index .index-label{font-size:10px}#albums .album-collection-count{font-size:8px}}
+@media(min-width:651px) and (max-height:760px){#albums .album-index{min-height:445px;padding-top:62px;padding-bottom:34px;gap:10px}#albums .album-index ol{display:none}#albums .album-index h3{font-size:26px;padding-bottom:12px}#albums .album-index #albumIntro{font-size:12px;line-height:1.8}#albums .album-index .index-label{font-size:8px}#albums .album-index .index-signature{font-size:20px}}
+@media(max-width:950px) and (min-width:651px){#albums .album-pin{grid-template-columns:minmax(250px,35%) minmax(0,1fr);column-gap:3%}#albums .album-index{padding-inline:13%;gap:10px}#albums .album-index h3{font-size:27px}#albums .album-index #albumIntro{font-size:12px;line-height:1.8}#albums .album-index .index-label{font-size:8px}#albums .album-index li{font-size:11px}}
+@media(max-width:650px){#albums .album-pin{grid-template-columns:minmax(0,1fr);column-gap:0;padding-left:18px;row-gap:14px}#albums .album-index{grid-area:2 / 1;justify-self:center;width:min(365px,calc(100% - 18px));min-height:560px;margin:0 18px 0 0;padding:82px 45px 46px;gap:12px}#albums .album-index h3{font-size:30px}#albums .album-index #albumIntro{font-size:14px;line-height:1.85}#albums .album-index .index-label{font-size:9px}#albums .album-index ol{display:block}#albums .album-index li{font-size:13px;padding-block:7px}#albums .album-index .index-signature{font-size:24px}#albums .album-window{grid-area:3 / 1;margin-top:0;padding-bottom:48px}#albums .album-window::after{height:50px;background-size:auto 76px}}
